@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Japan бот</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            /* Ставим японский узор на фон */
+            background-image: url("{{ url_for('static', filename='bg.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            text-align: center;
+            margin-top: 100px;
+            margin-bottom: 80px; /* Добавили отступ снизу, чтобы контент не перекрывался кнопками */
+        }
+        .card {
+            /* Белая карточка с прозрачностью, чтобы текст легко читался на темном фоне */
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            display: inline-block;
+        }
+        h1 { color: #222; }
+        p { color: #444; font-size: 18px; }
+        .btn { background: #b32424; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;}
+        .btn:hover { background: #8a1c1c; }
+
+        /* Новый стиль: фиксирует блок намертво внизу монитора */
+        .footer-buttons {
+            position: fixed;
+            bottom: 25px; /* Высота отступа от самого низа экрана */
+            left: 0;
+            width: 100%;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            z-index: 9999; /* Чтобы кнопки всегда были поверх картинок */
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Отличный бот для изучения хираганы!🚀</h1>
+        <p>Он точно стоит твоего внимания!</p>
+        <br>
+        <!-- Главная кнопка бота остается внутри карточки -->
+        <a href="https://t.me/japan_kurwa26_bot" class="btn" style="margin-bottom: 15px;">Открыть ТГ-бота</a>
+    </div>
+
+    <!-- Две кнопки вынесли из карточки вниз, и они прислоняются к низу монитора -->
+    <div class="footer-buttons">
+        <!-- Кнопка на будущее (пока отключена стилем opacity) -->
+        <a href="#" class="btn" style="background: #666; opacity: 0.6; cursor: not-allowed;">Оставить отзыв (скоро)</a>
+
+        <!-- Кнопка ведет на адрес /hiragana внутри нашего сайта -->
+        <a href="/hiragana" class="btn">Учить хирагану</a>
+    </div>
+</body>
+</html>

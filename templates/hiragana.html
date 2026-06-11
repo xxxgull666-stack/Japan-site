@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Изучение Хираганы</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("{{ url_for('static', filename='bg.jpg') }}");
+            background-size: cover; background-position: center; background-attachment: fixed;
+            text-align: center; margin-top: 50px;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.95); padding: 30px; border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5); display: inline-block; max-width: 600px;
+        }
+        h1 { color: #222; }
+        .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 20px 0; }
+        .kana-box { background: #f4f4f9; padding: 10px; border-radius: 8px; border: 1px solid #ddd; }
+        .kana { font-size: 24px; font-weight: bold; color: #b32424; }
+        .romaji { font-size: 14px; color: #666; }
+        .btn { background: #b32424; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 20px;}
+        .btn:hover { background: #8a1c1c; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Японский алфавит: Хирагана ⛩️</h1>
+        <p>Листайте вниз, чтобы изучить все знаки.</p>
+
+        <!-- Сетка с основными символами для примера -->
+        <div class="grid">
+            <div class="kana-box"><div class="kana">あ</div><div class="romaji">a</div></div>
+            <div class="kana-box"><div class="kana">い</div><div class="romaji">i</div></div>
+            <div class="kana-box"><div class="kana">う</div><div class="romaji">u</div></div>
+            <div class="kana-box"><div class="kana">え</div><div class="romaji">e</div></div>
+            <div class="kana-box"><div class="kana">お</div><div class="romaji">o</div></div>
+
+            <div class="kana-box"><div class="kana">か</div><div class="romaji">ka</div></div>
+            <div class="kana-box"><div class="kana">き</div><div class="romaji">ki</div></div>
+            <div class="kana-box"><div class="kana">く</div><div class="romaji">ku</div></div>
+            <div class="kana-box"><div class="kana">け</div><div class="romaji">ke</div></div>
+            <div class="kana-box"><div class="kana">こ</div><div class="romaji">ko</div></div>
+
+            <div class="kana-box"><div class="kana">さ</div><div class="romaji">sa</div></div>
+            <div class="kana-box"><div class="kana">し</div><div class="romaji">shi</div></div>
+            <div class="kana-box"><div class="kana">す</div><div class="romaji">su</div></div>
+            <div class="kana-box"><div class="kana">せ</div><div class="romaji">se</div></div>
+            <div class="kana-box"><div class="kana">そ</div><div class="romaji">so</div></div>
+        </div>
+
+        <p>...и так далее до самого конца алфавита!</p>
+
+        <!-- Ваша главная кнопка внизу страницы -->
+        <a href="/" class="btn">Наш тг бот!</a>
+    </div>
+</body>
+</html>
